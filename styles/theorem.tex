@@ -1,0 +1,34 @@
+% 定理环境设置
+
+\usepackage{amsthm}
+
+% 定义颜色
+\definecolor{myblue}{RGB}{173, 216, 230}    % 浅蓝
+\definecolor{mygreen}{RGB}{200, 230, 201}   % 浅绿
+\definecolor{myorange}{RGB}{255, 224, 178}  % 浅橙
+\definecolor{mygray}{RGB}{224, 224, 224}    % 浅灰
+
+% 定理类环境（绿色）
+\newtcbtheorem[number within=section]{thm}{Theorem}%
+{colback=mygreen!30,colframe=mygreen!80!black,fonttitle=\bfseries}{th}
+
+\newtcbtheorem[number within=section]{lem}{Lemma}%
+{colback=mygreen!30,colframe=mygreen!80!black,fonttitle=\bfseries}{lem}
+
+\newtcbtheorem[number within=section]{prop}{Proposition}%
+{colback=mygreen!30,colframe=mygreen!80!black,fonttitle=\bfseries}{prop}
+
+\newtcbtheorem[number within=section]{cor}{Corollary}%
+{colback=mygreen!30,colframe=mygreen!80!black,fonttitle=\bfseries}{cor}
+
+% 定义环境（蓝色）
+\newtcbtheorem[number within=section]{defn}{Definition}%
+{colback=myblue!30,colframe=myblue!80!black,fonttitle=\bfseries}{def}
+
+% 例子环境（橙色）
+\newtcbtheorem[number within=section]{ex}{Example}%
+{colback=myorange!30,colframe=myorange!80!black,fonttitle=\bfseries}{ex}
+
+% Remark 环境（灰色）
+\newtcbtheorem[number within=section]{rmk}{Remark}%
+{colback=mygray!30,colframe=mygray!80!black,fonttitle=\bfseries}{rmk}

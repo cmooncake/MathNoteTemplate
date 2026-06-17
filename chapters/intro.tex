@@ -1,0 +1,86 @@
+\section{Math Notebook 指令与环境示例}
+
+本节展示模板中预定义的常用数学指令与环境，既作为示例，也可作为后续写作时的快速参考。
+
+%------------------------------------------------
+\subsection{常用集合与算子指令}
+
+本模板中已经定义了如下常用指令：
+
+\begin{itemize}
+  \item 实数集：\verb|\R|，输出 $\R$
+  \item 复数集：\verb|\C|，输出 $\C$
+  \item 自然数集：\verb|\N|，输出 $\N$
+  \item 整数集：\verb|\Z|，输出 $\Z$
+  \item 期望算子：\verb|\E|，输出 $\E$
+  \item 方差算子：\verb|\Var|，输出 $\Var$
+  \item 协方差算子：\verb|\Cov|，输出 $\Cov$
+  \item 极值算子：\verb|\argmax|, \verb|\argmin|
+\end{itemize}
+
+\paragraph{示例公式：}
+\[
+  X \sim \mathcal{N}(0,1), \quad
+  \E[X] = 0, \quad \Var(X) = 1
+\]
+
+\[
+  \hat{\theta} = \argmax_{\theta \in \R} \ell(\theta)
+\]
+
+%------------------------------------------------
+\subsection{行间公式与对齐公式}
+
+\paragraph{行间公式：}
+\[
+  \int_{-\infty}^{+\infty} e^{-x^2} \, dx = \sqrt{\pi}
+\]
+
+\paragraph{多行对齐公式（align 环境）：}
+\begin{align}
+  (a+b)^2 &= a^2 + 2ab + b^2, \\
+  (a-b)^2 &= a^2 - 2ab + b^2
+\end{align}
+
+%------------------------------------------------
+\subsection{定理类环境示例}
+
+本模板统一了定理类环境风格与编号方式，以下展示各类环境。
+
+\subsubsection{定义（Definition）}
+\begin{defn}{Abelian Group}{}
+A group $G$ is called \emph{abelian} if $xy=yx$ for all $x,y \in G$.
+\label{def:AbelianGroup}
+\end{defn}
+
+\subsubsection{定理（Theorem）}
+\begin{thm}{Finite Cyclic Groups Are Abelian}{ex:thm:FCGAA}
+Every finite cyclic group is abelian.
+\end{thm}
+
+\subsubsection{引理（Lemma）}
+\begin{lem}{Commutativity Lemma}{}
+If a group is cyclic, then its elements commute.
+\end{lem}
+
+\subsubsection{命题（Proposition）}
+\begin{prop}{Closure Proposition}{}
+The set of even integers is closed under addition.
+\end{prop}
+
+\subsubsection{推论（Corollary）}
+\begin{cor}{}
+Every subgroup of an abelian group is abelian.
+\end{cor}
+
+\subsubsection{例子（Example）}
+\begin{ex}{Example of Abelian Group}{}
+The group $(\Z, +)$ of integers under addition is abelian.
+\end{ex}
+
+\subsubsection{备注（Remark）}
+\begin{rmk}{}{}
+Notice that the converse of “every abelian group is cyclic” is not true.
+\end{rmk}
+
+As defined in Definition~\ref{def:AbelianGroup}, vector spaces are fundamental in linear algebra.

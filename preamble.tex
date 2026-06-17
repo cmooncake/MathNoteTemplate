@@ -1,0 +1,45 @@
+% =========================
+%   Math Notebook Preamble
+% =========================
+
+% ---- 编译引擎：LuaLaTeX ----
+% ---- 中文支持 ----
+\usepackage[UTF8]{ctex}
+
+% ---- 数学宏包 ----
+\usepackage{amsmath, amssymb, mathtools}
+% \usepackage{physics} % 可选，物理/向量记号很好用
+
+% ---- tcolorbox & 定理库 ----
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems, breakable}
+
+% ---- 页面布局 ----
+\usepackage[a4paper, margin=2.5cm]{geometry}
+
+% ---- 超链接 ----
+\usepackage[colorlinks=true, linkcolor=blue]{hyperref}
+
+% ---- 图形 ----
+\usepackage{graphicx}
+\usepackage{float}
+
+% ---- 定理环境（独立文件） ----
+\input{styles/theorem}
+
+% ---- 标题环境 ----
+\usepackage{titling}
+
+% ---- 常用数学命令 ----
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\C}{\mathbb{C}}
+
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+
+\DeclareMathOperator*{\argmax}{arg\,max}
+\DeclareMathOperator*{\argmin}{arg\,min}

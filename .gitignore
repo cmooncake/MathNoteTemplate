@@ -1,0 +1,16 @@
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# VSCode
+.vscode/
+
+# latexmk build
+out/
+build/
+
+# Mac 临时
